@@ -1,0 +1,16 @@
+{
+  "name": "swotify-backend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@google/genai": "^3.8.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
